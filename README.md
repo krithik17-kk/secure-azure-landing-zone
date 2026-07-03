@@ -139,6 +139,9 @@ Parameterized templates — same code deploys to dev/staging/prod by changing pa
 
 <img width="1326" height="497" alt="image" src="https://github.com/user-attachments/assets/35b294c2-c61a-4e21-8266-ab8138c1cf00" />
 
+
+
+
 <img width="1316" height="656" alt="Screenshot 2026-07-03 091337" src="https://github.com/user-attachments/assets/bacb01ab-52be-4e2b-bf0d-4a4018ab5966" />
 
 
